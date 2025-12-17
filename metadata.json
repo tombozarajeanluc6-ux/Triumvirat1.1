@@ -1,0 +1,9 @@
+{
+  "name": "Triumvirat OS 1.2",
+  "description": "Système d'audit critique et de modélisation stratégique (Héphaïstos/Dédale/Prométhée).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
